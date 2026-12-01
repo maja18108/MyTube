@@ -1,4 +1,4 @@
-# Nazwa aplikacji
+# MyTube
 
 Aplikacja mobilna na platformę Android (Kotlin, Jetpack Compose) do przeglądania filmów z YouTube z filtrem produktywności. Projekt zaliczeniowy na kurs „Aplikacje mobilne na platformę Android".
 
