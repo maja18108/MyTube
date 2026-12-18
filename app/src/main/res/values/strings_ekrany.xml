@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Lista popularnych -->
+    <string name="szukaj">Szukaj</string>
+    <string name="szukaj_hint">Szukaj filmów</string>
+    <string name="odswiez">Odśwież</string>
+    <string name="ustawienia">Filtry</string>
+    <string name="wszystkie_kategorie">Wszystkie</string>
+    <string name="lista_pusta">Brak filmów.\nOdśwież listę albo poszerz wybór kategorii.</string>
+    <string name="zapisz_film">Dodaj do obejrzenia</string>
+    <string name="usun_z_zapisanych">Usuń z listy do obejrzenia</string>
+    <string name="na_liscie">Na liście do obejrzenia</string>
+    <string name="wiecej_opcji">Więcej opcji</string>
+    <string name="liczba_wyswietlen">%1$s wyświetleń</string>
+
+    <!-- Odtwarzacz -->
+    <string name="wroc">Wróć</string>
+    <string name="pelny_ekran">Pełny ekran</string>
+    <string name="wyjdz_z_pelnego_ekranu">Wyjdź z pełnego ekranu</string>
+    <string name="pokaz_wiecej">Pokaż więcej</string>
+    <string name="pokaz_mniej">Pokaż mniej</string>
+    <string name="laduje">Wczytywanie…</string>
+
+    <!-- Panel filtrowania -->
+    <string name="tytul_filtrow">Filtry</string>
+    <string name="sekcja_kategorie">Kategorie</string>
+    <string name="sekcja_hardblock">HardBlock</string>
+    <string name="opis_hardblock">Widoczne tylko filmy ocenione jako produktywne.</string>
+    <string name="hardblock_aktywny">Blokada włączona</string>
+    <string name="hardblock_nieaktywny">Blokada wyłączona</string>
+    <string name="sekcja_timer">Czas blokady</string>
+    <string name="minut">%1$d min</string>
+    <string name="do_obejrzenia">Do obejrzenia</string>
+    <string name="historia">Historia</string>
+</resources>
